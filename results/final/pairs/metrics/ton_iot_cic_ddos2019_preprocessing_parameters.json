@@ -1,0 +1,69 @@
+{
+  "feature_order": [
+    "flow_duration",
+    "forward_packets",
+    "backward_packets",
+    "total_packets",
+    "forward_bytes",
+    "backward_bytes",
+    "total_bytes",
+    "packet_rate",
+    "byte_rate",
+    "protocol"
+  ],
+  "fit_scope": "source training partition only",
+  "source_training_rows": 14627,
+  "imputer_strategy": "median",
+  "imputer_statistics": [
+    0.0034695,
+    2.0,
+    1.0,
+    2.0,
+    0.0,
+    0.0,
+    0.0,
+    998.0042405220102,
+    568.2105383505348,
+    6.0
+  ],
+  "scaler_type": "RobustScaler",
+  "scaler_mean": [
+    0.0034695,
+    2.0,
+    1.0,
+    2.0,
+    0.0,
+    0.0,
+    0.0,
+    998.0042405220102,
+    568.2105383505348,
+    6.0
+  ],
+  "scaler_scale": [
+    0.198067,
+    4.0,
+    1.0,
+    7.0,
+    130.0,
+    90.0,
+    178.0,
+    11504.793852276309,
+    72252.05377258624,
+    11.0
+  ],
+  "scaler_variance": [
+    0.039230536489,
+    16.0,
+    1.0,
+    49.0,
+    16900.0,
+    8100.0,
+    31684.0,
+    132360281.58337475,
+    5220359274.356693,
+    121.0
+  ],
+  "pipeline_path": "pair_matrix_oneclass_fix_retry_20261230\\models\\preprocessing_ton_iot_cic_ddos2019.joblib",
+  "selected_source_validation_preprocessing": "robust",
+  "source_validation_f1": 0.9901345291479821
+}

@@ -1,0 +1,64 @@
+{
+  "feature_order": [
+    "flow_duration",
+    "forward_packets",
+    "backward_packets",
+    "total_packets",
+    "forward_bytes",
+    "backward_bytes",
+    "total_bytes",
+    "packet_rate",
+    "byte_rate"
+  ],
+  "fit_scope": "source training partition only",
+  "source_training_rows": 16668,
+  "imputer_strategy": "median",
+  "imputer_statistics": [
+    0.003874,
+    1.0,
+    0.0,
+    2.0,
+    0.0,
+    0.0,
+    0.0,
+    929.8710174130906,
+    697.3578387251907
+  ],
+  "scaler_type": "RobustScaler",
+  "scaler_mean": [
+    0.003874,
+    1.0,
+    0.0,
+    2.0,
+    0.0,
+    0.0,
+    0.0,
+    929.8710174130906,
+    697.3578387251907
+  ],
+  "scaler_scale": [
+    0.1326235,
+    3.0,
+    1.0,
+    5.0,
+    130.0,
+    48.0,
+    130.0,
+    4819.633003156844,
+    31507.95470808023
+  ],
+  "scaler_variance": [
+    0.017588992752250003,
+    9.0,
+    1.0,
+    25.0,
+    16900.0,
+    2304.0,
+    16900.0,
+    23228862.28511866,
+    992751209.8864352
+  ],
+  "pipeline_path": "pair_matrix_oneclass_fix_retry_20261230\\models\\preprocessing_ton_iot_cic_ids2017.joblib",
+  "selected_source_validation_preprocessing": "robust",
+  "source_validation_f1": 0.9869281045751634
+}

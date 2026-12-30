@@ -1,0 +1,29 @@
+{
+  "feature_order": [
+    "packet_rate",
+    "protocol"
+  ],
+  "fit_scope": "source training partition only",
+  "source_training_rows": 15649,
+  "imputer_strategy": "median",
+  "imputer_statistics": [
+    159.49387,
+    17.0
+  ],
+  "scaler_type": "RobustScaler",
+  "scaler_mean": [
+    159.49387,
+    17.0
+  ],
+  "scaler_scale": [
+    16127.6985231,
+    11.0
+  ],
+  "scaler_variance": [
+    260102659.65200192,
+    121.0
+  ],
+  "pipeline_path": "pair_matrix_oneclass_fix_retry_20261230\\models\\preprocessing_cic_ddos2019_ciciot2023.joblib",
+  "selected_source_validation_preprocessing": "robust",
+  "source_validation_f1": 0.9441797140912185
+}

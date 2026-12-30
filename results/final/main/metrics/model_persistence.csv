@@ -1,0 +1,9 @@
+method,model,status,path,error
+source_only,Spark Logistic Regression,failed,models\source_only_spark_logistic_regression,Py4JJavaError: An error occurred while calling o12068.save.
+source_only,Spark Decision Tree,failed,models\source_only_spark_decision_tree,Py4JJavaError: An error occurred while calling o12249.save.
+source_only,Spark Random Forest,failed,models\source_only_spark_random_forest,Py4JJavaError: An error occurred while calling o13659.save.
+source_only,Spark Gradient Boosted Tree,failed,models\source_only_spark_gradient_boosted_tree,Py4JJavaError: An error occurred while calling o14414.save.
+coral,Spark Logistic Regression,failed,models\coral_spark_logistic_regression,Py4JJavaError: An error occurred while calling o14751.save.
+coral,Spark Decision Tree,failed,models\coral_spark_decision_tree,Py4JJavaError: An error occurred while calling o15067.save.
+coral,Spark Random Forest,failed,models\coral_spark_random_forest,Py4JJavaError: An error occurred while calling o16623.save.
+coral,Spark Gradient Boosted Tree,failed,models\coral_spark_gradient_boosted_tree,Py4JJavaError: An error occurred while calling o17525.save.

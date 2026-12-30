@@ -1,0 +1,803 @@
+{
+  "run_id": "20261230T183500Z",
+  "run_directory": "results\\phase3\\20261230T183500Z",
+  "spark_version": "4.0.1",
+  "spark_master": "local[2]",
+  "source_training_rows": 57870,
+  "source_holdout_rows": 13730,
+  "target_adaptation_rows": 155293,
+  "target_test_rows": 40369,
+  "feature_order": [
+    "flow_duration",
+    "forward_packets",
+    "backward_packets",
+    "total_packets",
+    "forward_bytes",
+    "backward_bytes",
+    "total_bytes",
+    "packet_rate",
+    "byte_rate",
+    "protocol"
+  ],
+  "preprocessing_parameters": {
+    "feature_order": [
+      "flow_duration",
+      "forward_packets",
+      "backward_packets",
+      "total_packets",
+      "forward_bytes",
+      "backward_bytes",
+      "total_bytes",
+      "packet_rate",
+      "byte_rate",
+      "protocol"
+    ],
+    "fit_scope": "source training partition only",
+    "source_training_rows": 57870,
+    "imputer_strategy": "median",
+    "imputer_statistics": [
+      12.157188000000001,
+      4.0,
+      0.0,
+      4.0,
+      360.0,
+      0.0,
+      480.0,
+      0.483015,
+      61.11244976477263,
+      3.0
+    ],
+    "scaler_mean": [
+      122.14152391743686,
+      889.1770347330223,
+      297.19208570934853,
+      1186.4503888024883,
+      716840.7014342492,
+      293136.9503369622,
+      1009977.6517712113,
+      609.206297589564,
+      76579.20068436167,
+      2.4075168481078277
+    ],
+    "scaler_scale": [
+      373.68056887011835,
+      4671.125535529524,
+      2906.1854257639893,
+      6891.7816385407605,
+      4341749.831595613,
+      2913958.5149487285,
+      6697956.882055483,
+      8237.435600041727,
+      1714311.5566395023,
+      0.9283705926711971
+    ],
+    "scaler_variance": [
+      139637.16755109528,
+      21819413.768675983,
+      8445913.728923019,
+      47496654.15332757,
+      18850791600160.535,
+      8491154226842.199,
+      44862626393874.41,
+      67855345.26483479,
+      2938864113227.7534,
+      0.8618719573366699
+    ]
+  },
+  "selected_model_parameters": {
+    "Spark Logistic Regression": {
+      "regParam": 0.0,
+      "threshold": 0.35,
+      "threshold_validation_f1": 0.7543383307755873
+    },
+    "Spark Decision Tree": {
+      "maxDepth": 10,
+      "threshold": 0.05,
+      "threshold_validation_f1": 0.9996874511642444
+    },
+    "Spark Random Forest": {
+      "numTrees": 60,
+      "maxDepth": 12,
+      "threshold": 0.39999999999999997,
+      "threshold_validation_f1": 0.99984375
+    },
+    "Spark Gradient Boosted Tree": {
+      "maxIter": 30,
+      "maxDepth": 5,
+      "threshold": 0.25,
+      "threshold_validation_f1": 0.99953125
+    }
+  },
+  "selected_coral_regularization": 0.01,
+  "coral_alignment_seconds": 0.09757030010223389,
+  "coral_tuning_seconds": 133.2368472001981,
+  "coral_alignment": {
+    "regularization": 0.01,
+    "regularization_method": "relative_ridge: lambda * mean_covariance_variance",
+    "source_ridge": 0.010000172804092003,
+    "target_ridge": 26.71467441559077,
+    "source_mean": [
+      1.5716169030117992e-17,
+      -1.5716169030117992e-17,
+      -1.5716169030117992e-17,
+      0.0,
+      0.0,
+      -7.858084515058996e-18,
+      1.5716169030117992e-17,
+      7.858084515058996e-18,
+      -5.893563386294247e-18,
+      2.514587044818879e-16
+    ],
+    "target_mean": [
+      -0.30105916988430903,
+      -0.18627408044913824,
+      -0.10056451461465625,
+      -0.1686719153106604,
+      -0.163620215071111,
+      -0.09929884052458793,
+      -0.1492620452335589,
+      13.162681608890813,
+      27.627615249356754,
+      10.94643447290992
+    ],
+    "source_covariance": [
+      [
+        1.0000172804092007,
+        0.7467491969032368,
+        0.41435637353071214,
+        0.6808678934731586,
+        0.6568320564210814,
+        0.40819412256973125,
+        0.6033573044332198,
+        -0.013736064481824423,
+        -0.013024682907193828,
+        -0.2053286320776656
+      ],
+      [
+        0.7467491969032368,
+        1.0000172804092013,
+        0.6346601494396791,
+        0.9454256210683815,
+        0.9595744592691097,
+        0.6335983956273493,
+        0.8976635402117048,
+        -0.00899987162822713,
+        -0.006261554938846138,
+        -0.14416003618717585
+      ],
+      [
+        0.41435637353071214,
+        0.6346601494396791,
+        1.0000172804091991,
+        0.851862296266839,
+        0.6940056689767222,
+        0.998882622684621,
+        0.8844341079714918,
+        -0.0070960798190932255,
+        -0.0024224317739876384,
+        -0.06153790128060219
+      ],
+      [
+        0.6808678934731586,
+        0.9454256210683815,
+        0.851862296266839,
+        1.000017280409202,
+        0.9430398079792225,
+        0.8506641122730036,
+        0.9813802890268479,
+        -0.009092632604048257,
+        -0.0052659891836585706,
+        -0.12365676575018561
+      ],
+      [
+        0.6568320564210814,
+        0.9595744592691097,
+        0.6940056689767222,
+        0.9430398079792225,
+        1.0000172804092002,
+        0.692437086080972,
+        0.9494772680456025,
+        -0.011414735709489374,
+        -0.005032816777467674,
+        -0.13322270164503616
+      ],
+      [
+        0.40819412256973125,
+        0.6335983956273493,
+        0.998882622684621,
+        0.8506641122730036,
+        0.692437086080972,
+        1.0000172804091993,
+        0.8839109560541122,
+        -0.006996213231489139,
+        -0.0023594456830120457,
+        -0.06123732422178658
+      ],
+      [
+        0.6033573044332198,
+        0.8976635402117048,
+        0.8844341079714918,
+        0.9813802890268479,
+        0.9494772680456025,
+        0.8839109560541122,
+        1.0000172804092007,
+        -0.010442975849855457,
+        -0.004288853861026672,
+        -0.11299903509509195
+      ],
+      [
+        -0.013736064481824423,
+        -0.00899987162822713,
+        -0.0070960798190932255,
+        -0.009092632604048257,
+        -0.011414735709489374,
+        -0.006996213231489139,
+        -0.010442975849855457,
+        1.0000172804092002,
+        0.5679891378679454,
+        -0.04874174221104813
+      ],
+      [
+        -0.013024682907193828,
+        -0.006261554938846138,
+        -0.0024224317739876384,
+        -0.0052659891836585706,
+        -0.005032816777467674,
+        -0.0023594456830120457,
+        -0.004288853861026672,
+        0.5679891378679454,
+        1.0000172804091998,
+        -0.023845963402010468
+      ],
+      [
+        -0.2053286320776656,
+        -0.14416003618717585,
+        -0.06153790128060219,
+        -0.12365676575018561,
+        -0.13322270164503616,
+        -0.06123732422178658,
+        -0.11299903509509195,
+        -0.04874174221104813,
+        -0.023845963402010468,
+        1.0000172804092002
+      ]
+    ],
+    "target_covariance": [
+      [
+        0.004747137860302994,
+        6.128041824673455e-05,
+        0.00020936846372365266,
+        0.00012982304885938997,
+        -2.111679625060745e-05,
+        0.0001479480451703033,
+        5.0676739997905916e-05,
+        -0.3415210208209484,
+        -0.7139782880899647,
+        -0.169878827675045
+      ],
+      [
+        6.128041824673455e-05,
+        0.0024364072035354266,
+        0.00039249739247238874,
+        0.001816864602182502,
+        4.461884255500138e-05,
+        0.0007073964453163258,
+        0.0003366769579339402,
+        -0.023176435790779236,
+        -0.04880295914787329,
+        0.00537633513243648
+      ],
+      [
+        0.00020936846372365266,
+        0.00039249739247238874,
+        0.0010214805069849607,
+        0.0006967743040281519,
+        7.961229908967893e-06,
+        0.00187668165228733,
+        0.0008216144484134755,
+        -0.021855474141973908,
+        -0.04624540347964367,
+        -0.010221219011202532
+      ],
+      [
+        0.00012982304885938997,
+        0.001816864602182502,
+        0.0006967743040281519,
+        0.0015252598698837431,
+        3.359900781854518e-05,
+        0.0012708357469071647,
+        0.0005746589893182621,
+        -0.024924774242529178,
+        -0.05257892447719482,
+        -0.0006661878800010891
+      ],
+      [
+        -2.111679625060745e-05,
+        4.461884255500138e-05,
+        7.961229908967893e-06,
+        3.359900781854518e-05,
+        5.2546657744948345e-05,
+        4.89162202613735e-06,
+        3.618990542017769e-05,
+        -0.00533005678476955,
+        -0.0050135722897499315,
+        0.00581136054853168
+      ],
+      [
+        0.0001479480451703033,
+        0.0007073964453163258,
+        0.00187668165228733,
+        0.0012708357469071647,
+        4.89162202613735e-06,
+        0.00361177351404413,
+        0.0015744795868538124,
+        -0.016960900380605808,
+        -0.034555989914480785,
+        -0.009013297267788408
+      ],
+      [
+        5.0676739997905916e-05,
+        0.0003366769579339402,
+        0.0008216144484134755,
+        0.0005746589893182621,
+        3.618990542017769e-05,
+        0.0015744795868538124,
+        0.0007084392745497891,
+        -0.010833920628444346,
+        -0.018283545244459225,
+        -0.0001542113000271237
+      ],
+      [
+        -0.3415210208209484,
+        -0.023176435790779236,
+        -0.021855474141973908,
+        -0.024924774242529178,
+        -0.00533005678476955,
+        -0.016960900380605808,
+        -0.010833920628444346,
+        2291.374029372146,
+        5086.077836910854,
+        1.7970659230754653
+      ],
+      [
+        -0.7139782880899647,
+        -0.04880295914787329,
+        -0.04624540347964367,
+        -0.05257892447719482,
+        -0.0050135722897499315,
+        -0.034555989914480785,
+        -0.018283545244459225,
+        5086.077836910854,
+        24388.48269747159,
+        119.71859785693339
+      ],
+      [
+        -0.169878827675045,
+        0.00537633513243648,
+        -0.010221219011202532,
+        -0.0006661878800010891,
+        0.00581136054853168,
+        -0.009013297267788408,
+        -0.0001542113000271237,
+        1.7970659230754653,
+        119.71859785693339,
+        34.80358570215076
+      ]
+    ],
+    "alignment_matrix": [
+      [
+        7.356549217504213,
+        -2.652710389937697,
+        -0.05641146565627906,
+        -1.8221288572961822,
+        0.0914171191778982,
+        0.45599452151540854,
+        0.257639666979364,
+        0.4374411419926748,
+        1.14751817393862,
+        0.7376053251059693
+      ],
+      [
+        -2.6528068562079805,
+        24.889137325177867,
+        4.023624079750693,
+        -16.465269768811726,
+        -6.547001466002468,
+        3.121161247607753,
+        -2.8860305401878694,
+        -0.1893031462408815,
+        0.31005127296874985,
+        0.03734577971314993
+      ],
+      [
+        -0.056120161772457,
+        4.023401348408033,
+        29.682762486862405,
+        -6.551612536215786,
+        2.55645114366612,
+        -19.395348369612,
+        -6.780839293128572,
+        -0.01833844694188967,
+        -0.06693383105256177,
+        -0.1046956594219615
+      ],
+      [
+        -1.8220710578557666,
+        -16.46536369029064,
+        -6.5514615562549,
+        37.76331956404797,
+        -3.3594833883091857,
+        -6.063433603650694,
+        -4.815592423570749,
+        -0.13597592895278351,
+        0.18247228550711733,
+        -0.01906001716981967
+      ],
+      [
+        0.09096710512122537,
+        -6.547432192250765,
+        2.5562562111400027,
+        -3.3598575149081675,
+        24.018621289812817,
+        3.3012056415339552,
+        -16.498219851500966,
+        0.2736801081195636,
+        -0.3860756417404534,
+        0.2082244295367741
+      ],
+      [
+        0.45617171189457373,
+        3.1211057454162847,
+        -19.394279601764158,
+        -6.063020545155971,
+        3.3015588276242864,
+        29.691386957279196,
+        -7.428570745440901,
+        0.0002804385341347229,
+        -0.0028992168483639716,
+        -0.03633288239031855
+      ],
+      [
+        0.2574250458544509,
+        -2.8863338919017267,
+        -6.780500682870511,
+        -4.815655238065928,
+        -16.498066197239908,
+        -7.428799687740054,
+        37.75950373282926,
+        0.17752693403853798,
+        -0.25152327490220755,
+        0.11916855899744741
+      ],
+      [
+        0.03776007037996062,
+        -0.03511399070417557,
+        -0.0023091736695251917,
+        -0.024779995498979444,
+        0.05070840698860752,
+        -0.0004719402670873651,
+        0.03266488677010069,
+        37.261479639816805,
+        -24.401093537294756,
+        -0.5453935279304599
+      ],
+      [
+        0.02662702984002264,
+        0.016026636018746997,
+        -0.001679231799710918,
+        0.010174822025924407,
+        -0.02232054795743224,
+        -3.385703836010621e-05,
+        -0.014483355902199546,
+        15.773292445193993,
+        167.91870265786466,
+        1.0830720561776113
+      ],
+      [
+        0.48769288704363517,
+        0.016904787079800532,
+        -0.06943734095949984,
+        -0.017974450257380755,
+        0.14311580096070353,
+        -0.023780397296494053,
+        0.08242482345742602,
+        0.6829656624330916,
+        1.8160940989287069,
+        7.884834521160716
+      ]
+    ],
+    "source_rows": 57870,
+    "target_adaptation_rows": 155293,
+    "target_test_data_used": false,
+    "target_labels_used": false
+  },
+  "models": [
+    "Spark Logistic Regression",
+    "Spark Decision Tree",
+    "Spark Random Forest",
+    "Spark Gradient Boosted Tree"
+  ],
+  "ensemble": "Four-model majority vote; ties predict attack; attack probability is the mean member probability",
+  "persistence_status": [
+    {
+      "method": "source_only",
+      "model": "Spark Logistic Regression",
+      "status": "failed",
+      "path": "models\\source_only_spark_logistic_regression",
+      "error": "Py4JJavaError: An error occurred while calling o12068.save."
+    },
+    {
+      "method": "source_only",
+      "model": "Spark Decision Tree",
+      "status": "failed",
+      "path": "models\\source_only_spark_decision_tree",
+      "error": "Py4JJavaError: An error occurred while calling o12249.save."
+    },
+    {
+      "method": "source_only",
+      "model": "Spark Random Forest",
+      "status": "failed",
+      "path": "models\\source_only_spark_random_forest",
+      "error": "Py4JJavaError: An error occurred while calling o13659.save."
+    },
+    {
+      "method": "source_only",
+      "model": "Spark Gradient Boosted Tree",
+      "status": "failed",
+      "path": "models\\source_only_spark_gradient_boosted_tree",
+      "error": "Py4JJavaError: An error occurred while calling o14414.save."
+    },
+    {
+      "method": "coral",
+      "model": "Spark Logistic Regression",
+      "status": "failed",
+      "path": "models\\coral_spark_logistic_regression",
+      "error": "Py4JJavaError: An error occurred while calling o14751.save."
+    },
+    {
+      "method": "coral",
+      "model": "Spark Decision Tree",
+      "status": "failed",
+      "path": "models\\coral_spark_decision_tree",
+      "error": "Py4JJavaError: An error occurred while calling o15067.save."
+    },
+    {
+      "method": "coral",
+      "model": "Spark Random Forest",
+      "status": "failed",
+      "path": "models\\coral_spark_random_forest",
+      "error": "Py4JJavaError: An error occurred while calling o16623.save."
+    },
+    {
+      "method": "coral",
+      "model": "Spark Gradient Boosted Tree",
+      "status": "failed",
+      "path": "models\\coral_spark_gradient_boosted_tree",
+      "error": "Py4JJavaError: An error occurred while calling o17525.save."
+    }
+  ],
+  "errors": [
+    {
+      "stage": "model_persistence",
+      "method": "source_only",
+      "model": "Spark Logistic Regression",
+      "status": "failed",
+      "path": "models\\source_only_spark_logistic_regression",
+      "error": "Py4JJavaError: An error occurred while calling o12068.save."
+    },
+    {
+      "stage": "model_persistence",
+      "method": "source_only",
+      "model": "Spark Decision Tree",
+      "status": "failed",
+      "path": "models\\source_only_spark_decision_tree",
+      "error": "Py4JJavaError: An error occurred while calling o12249.save."
+    },
+    {
+      "stage": "model_persistence",
+      "method": "source_only",
+      "model": "Spark Random Forest",
+      "status": "failed",
+      "path": "models\\source_only_spark_random_forest",
+      "error": "Py4JJavaError: An error occurred while calling o13659.save."
+    },
+    {
+      "stage": "model_persistence",
+      "method": "source_only",
+      "model": "Spark Gradient Boosted Tree",
+      "status": "failed",
+      "path": "models\\source_only_spark_gradient_boosted_tree",
+      "error": "Py4JJavaError: An error occurred while calling o14414.save."
+    },
+    {
+      "stage": "model_persistence",
+      "method": "coral",
+      "model": "Spark Logistic Regression",
+      "status": "failed",
+      "path": "models\\coral_spark_logistic_regression",
+      "error": "Py4JJavaError: An error occurred while calling o14751.save."
+    },
+    {
+      "stage": "model_persistence",
+      "method": "coral",
+      "model": "Spark Decision Tree",
+      "status": "failed",
+      "path": "models\\coral_spark_decision_tree",
+      "error": "Py4JJavaError: An error occurred while calling o15067.save."
+    },
+    {
+      "stage": "model_persistence",
+      "method": "coral",
+      "model": "Spark Random Forest",
+      "status": "failed",
+      "path": "models\\coral_spark_random_forest",
+      "error": "Py4JJavaError: An error occurred while calling o16623.save."
+    },
+    {
+      "stage": "model_persistence",
+      "method": "coral",
+      "model": "Spark Gradient Boosted Tree",
+      "status": "failed",
+      "path": "models\\coral_spark_gradient_boosted_tree",
+      "error": "Py4JJavaError: An error occurred while calling o17525.save."
+    }
+  ],
+  "anomaly_review_rows": [
+    {
+      "method": "coral",
+      "model": "Spark Logistic Regression",
+      "evaluation_split": "source_holdout",
+      "prediction_file": "coral_spark_logistic_regression_source_holdout.parquet",
+      "rows": 13730,
+      "actual_class_count": 2,
+      "predicted_class_count": 1,
+      "all_one_class_prediction": true,
+      "zero_f1": true,
+      "near_perfect_f1": false,
+      "roc_auc": 0.5,
+      "f1": 0.0
+    },
+    {
+      "method": "coral",
+      "model": "Spark Decision Tree",
+      "evaluation_split": "source_holdout",
+      "prediction_file": "coral_spark_decision_tree_source_holdout.parquet",
+      "rows": 13730,
+      "actual_class_count": 2,
+      "predicted_class_count": 1,
+      "all_one_class_prediction": true,
+      "zero_f1": true,
+      "near_perfect_f1": false,
+      "roc_auc": 0.5,
+      "f1": 0.0
+    },
+    {
+      "method": "coral",
+      "model": "Spark Random Forest",
+      "evaluation_split": "source_holdout",
+      "prediction_file": "coral_spark_random_forest_source_holdout.parquet",
+      "rows": 13730,
+      "actual_class_count": 2,
+      "predicted_class_count": 1,
+      "all_one_class_prediction": true,
+      "zero_f1": true,
+      "near_perfect_f1": false,
+      "roc_auc": 0.7145031018964257,
+      "f1": 0.0
+    },
+    {
+      "method": "coral",
+      "model": "Spark Hard-Voting Ensemble",
+      "evaluation_split": "source_holdout",
+      "prediction_file": "coral_spark_hard_voting_ensemble_source_holdout.parquet",
+      "rows": 13730,
+      "actual_class_count": 2,
+      "predicted_class_count": 1,
+      "all_one_class_prediction": true,
+      "zero_f1": true,
+      "near_perfect_f1": false,
+      "roc_auc": 0.695084034552608,
+      "f1": 0.0
+    },
+    {
+      "method": "coral",
+      "model": "Spark Logistic Regression",
+      "evaluation_split": "target_test",
+      "prediction_file": "coral_spark_logistic_regression_target_test.parquet",
+      "rows": 40369,
+      "actual_class_count": 2,
+      "predicted_class_count": 1,
+      "all_one_class_prediction": true,
+      "zero_f1": true,
+      "near_perfect_f1": false,
+      "roc_auc": 0.6068497906089145,
+      "f1": 0.0
+    },
+    {
+      "method": "coral",
+      "model": "Spark Decision Tree",
+      "evaluation_split": "target_test",
+      "prediction_file": "coral_spark_decision_tree_target_test.parquet",
+      "rows": 40369,
+      "actual_class_count": 2,
+      "predicted_class_count": 1,
+      "all_one_class_prediction": true,
+      "zero_f1": true,
+      "near_perfect_f1": false,
+      "roc_auc": 0.5,
+      "f1": 0.0
+    },
+    {
+      "method": "coral",
+      "model": "Spark Random Forest",
+      "evaluation_split": "target_test",
+      "prediction_file": "coral_spark_random_forest_target_test.parquet",
+      "rows": 40369,
+      "actual_class_count": 2,
+      "predicted_class_count": 1,
+      "all_one_class_prediction": true,
+      "zero_f1": true,
+      "near_perfect_f1": false,
+      "roc_auc": 0.47103722803376913,
+      "f1": 0.0
+    },
+    {
+      "method": "coral",
+      "model": "Spark Gradient Boosted Tree",
+      "evaluation_split": "target_test",
+      "prediction_file": "coral_spark_gradient_boosted_tree_target_test.parquet",
+      "rows": 40369,
+      "actual_class_count": 2,
+      "predicted_class_count": 2,
+      "all_one_class_prediction": false,
+      "zero_f1": true,
+      "near_perfect_f1": false,
+      "roc_auc": 0.7081076324693996,
+      "f1": 0.0
+    },
+    {
+      "method": "coral",
+      "model": "Spark Hard-Voting Ensemble",
+      "evaluation_split": "target_test",
+      "prediction_file": "coral_spark_hard_voting_ensemble_target_test.parquet",
+      "rows": 40369,
+      "actual_class_count": 2,
+      "predicted_class_count": 1,
+      "all_one_class_prediction": true,
+      "zero_f1": true,
+      "near_perfect_f1": false,
+      "roc_auc": 0.6013166869262587,
+      "f1": 0.0
+    }
+  ],
+  "prediction_metric_recalculation_passed": true,
+  "split_manifest": {
+    "seed": 42,
+    "source": "BoT-IoT",
+    "target": "CIC-DDoS2019",
+    "source_phase2_train_rows": 57870,
+    "source_phase2_holdout_rows": 13730,
+    "source_inner_train_rows": 46097,
+    "source_inner_validation_rows": 11773,
+    "target_adaptation_rows": 155293,
+    "target_test_rows": 40369,
+    "source_train_holdout_overlap_groups": 0,
+    "source_inner_train_validation_overlap_groups": 0,
+    "target_adaptation_test_overlap_groups": 0,
+    "features": [
+      "flow_duration",
+      "forward_packets",
+      "backward_packets",
+      "total_packets",
+      "forward_bytes",
+      "backward_bytes",
+      "total_bytes",
+      "packet_rate",
+      "byte_rate",
+      "protocol"
+    ],
+    "target_labels_loaded_after_final_training": true,
+    "coral_target_test_features_used": false,
+    "coral_target_labels_used": false
+  }
+}

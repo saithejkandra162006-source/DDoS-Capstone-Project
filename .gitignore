@@ -1,0 +1,70 @@
+# Python environments and generated interpreter/test caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebook and operating-system transient files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local secrets and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.p8
+
+# Build and editor temporary files
+build/
+dist/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.swp
+*~
+
+# Restricted datasets and data-derived training inputs stay local.
+/datasets/
+
+# Keep only the curated final result bundle; archives and prior runs stay local.
+/results/archive/
+/results/phase3/
+/results/metrics/
+/results/comparisons/
+/results/confusion_matrices/
+/results/figures/
+/results/graphs/
+/results/logs/
+/results/performance_tables/
+/results/dataset_inventory/
+/results/predictions/
+/results/models/
+/results/saved_models/
+/results/organization_move_manifest.csv
+
+# Exclude fitted model artifacts from publication.
+/models/
+/saved_models/
+**/models/
+**/saved_models/
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+*.pt
+*.pth
+*.model
+
+# Logs, local environment files, and cache data.
+/logs/

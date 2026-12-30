@@ -1,0 +1,64 @@
+{
+  "feature_order": [
+    "flow_duration",
+    "forward_packets",
+    "backward_packets",
+    "total_packets",
+    "forward_bytes",
+    "backward_bytes",
+    "total_bytes",
+    "packet_rate",
+    "byte_rate"
+  ],
+  "fit_scope": "source training partition only",
+  "source_training_rows": 16088,
+  "imputer_strategy": "median",
+  "imputer_statistics": [
+    9.998239e-07,
+    3.229682e-06,
+    5.314061e-05,
+    5.314061e-05,
+    2.0185448e-06,
+    1.8545454e-06,
+    6.106108e-06,
+    3.3978035e-05,
+    1.3682236000000001e-07
+  ],
+  "scaler_type": "RobustScaler",
+  "scaler_mean": [
+    9.998239e-07,
+    3.229682e-06,
+    5.314061e-05,
+    5.314061e-05,
+    2.0185448e-06,
+    1.8545454e-06,
+    6.106108e-06,
+    3.3978035e-05,
+    1.3682236000000001e-07
+  ],
+  "scaler_scale": [
+    2.299999999872906e-12,
+    3.229682e-06,
+    0.00021256245,
+    0.000215792132,
+    2.2405848e-05,
+    3.1272728e-05,
+    3.7593188999999994e-05,
+    0.0006533591968249999,
+    2.6835920250000002e-05
+  ],
+  "scaler_variance": [
+    5.289999999415368e-24,
+    1.0430845821124e-11,
+    4.51827951500025e-08,
+    4.6566244233105426e-08,
+    5.020220245991039e-10,
+    9.77983516561984e-10,
+    1.4132478591897206e-09,
+    4.26878240075809e-07,
+    7.201666156643602e-10
+  ],
+  "pipeline_path": "pair_matrix_oneclass_fix_retry_20261230\\models\\preprocessing_cse_cic_ids2018_cic_ids2017.joblib",
+  "selected_source_validation_preprocessing": "robust",
+  "source_validation_f1": 0.9579778830963666
+}

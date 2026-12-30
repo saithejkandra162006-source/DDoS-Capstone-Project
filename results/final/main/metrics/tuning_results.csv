@@ -1,0 +1,16 @@
+method,model,candidate_index,parameters,validation_f1,elapsed_seconds,selection_data,selected_threshold
+source_only,Spark Logistic Regression,1,"{""regParam"": 0.0}",0.665341812400636,17.191118700196967,source training inner validation only,
+source_only,Spark Logistic Regression,2,"{""regParam"": 0.01}",0.661861980452167,11.600216699996963,source training inner validation only,
+source_only,Spark Decision Tree,1,"{""maxDepth"": 5}",0.9950179044060408,17.101023899856955,source training inner validation only,
+source_only,Spark Decision Tree,2,"{""maxDepth"": 10}",0.9996874511642444,16.920903699938208,source training inner validation only,
+source_only,Spark Random Forest,1,"{""maxDepth"": 8, ""numTrees"": 30}",0.9992182614133833,37.08379389997572,source training inner validation only,
+source_only,Spark Random Forest,2,"{""maxDepth"": 12, ""numTrees"": 60}",0.99984375,43.654938800027594,source training inner validation only,
+source_only,Spark Gradient Boosted Tree,1,"{""maxDepth"": 3, ""maxIter"": 15}",0.9922346850733391,16.90066789998673,source training inner validation only,
+source_only,Spark Gradient Boosted Tree,2,"{""maxDepth"": 5, ""maxIter"": 30}",0.9993749023284888,43.26618999987841,source training inner validation only,
+coral_regularization,Spark Random Forest,1,"{""regularization"": 1e-06}",0.9982793680588143,39.484191600000486,source training inner validation labels and unlabeled target adaptation features only,0.5499999999999999
+coral_regularization,Spark Random Forest,2,"{""regularization"": 0.0001}",0.99859375,38.77937399991788,source training inner validation labels and unlabeled target adaptation features only,0.3
+coral_regularization,Spark Random Forest,3,"{""regularization"": 0.01}",0.9987496092528916,54.969267500098795,source training inner validation labels and unlabeled target adaptation features only,0.3
+coral,Spark Logistic Regression,1,"{""coral_regularization"": 0.01, ""threshold"": 0.39999999999999997}",0.8248668312329479,0.0,aligned source training inner validation only,
+coral,Spark Decision Tree,1,"{""coral_regularization"": 0.01, ""threshold"": 0.44999999999999996}",0.9982831278289371,0.0,aligned source training inner validation only,
+coral,Spark Random Forest,1,"{""coral_regularization"": 0.01, ""threshold"": 0.35}",0.9996093444800375,0.0,aligned source training inner validation only,
+coral,Spark Gradient Boosted Tree,1,"{""coral_regularization"": 0.01, ""threshold"": 0.7999999999999999}",0.9967207995003123,0.0,aligned source training inner validation only,

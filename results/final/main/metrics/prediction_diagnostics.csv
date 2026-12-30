@@ -1,0 +1,21 @@
+method,model,evaluation_split,prediction_file,rows,actual_class_count,predicted_class_count,all_one_class_prediction,zero_f1,near_perfect_f1,roc_auc,f1
+source_only,Spark Logistic Regression,source_holdout,source_only_spark_logistic_regression_source_holdout.parquet,13730,2,2,False,False,False,0.5979848026720764,0.702263856362217
+source_only,Spark Decision Tree,source_holdout,source_only_spark_decision_tree_source_holdout.parquet,13730,2,2,False,False,False,0.9991984776647729,0.9972798854688618
+source_only,Spark Random Forest,source_holdout,source_only_spark_random_forest_source_holdout.parquet,13730,2,2,False,False,False,0.9997146661573876,0.9967818064792963
+source_only,Spark Gradient Boosted Tree,source_holdout,source_only_spark_gradient_boosted_tree_source_holdout.parquet,13730,2,2,False,False,False,0.9996223285427942,0.9962825278810409
+source_only,Spark Hard-Voting Ensemble,source_holdout,source_only_spark_hard_voting_ensemble_source_holdout.parquet,13730,2,2,False,False,False,0.999489319923704,0.9962123919102408
+source_only,Spark Logistic Regression,target_test,source_only_spark_logistic_regression_target_test.parquet,40369,2,2,False,False,False,0.3431880987224205,9.980537950995559e-05
+source_only,Spark Decision Tree,target_test,source_only_spark_decision_tree_target_test.parquet,40369,2,2,False,False,False,0.3395862067725753,0.19809155695132263
+source_only,Spark Random Forest,target_test,source_only_spark_random_forest_target_test.parquet,40369,2,2,False,False,False,0.5753138587284921,0.5569931926809251
+source_only,Spark Gradient Boosted Tree,target_test,source_only_spark_gradient_boosted_tree_target_test.parquet,40369,2,2,False,False,False,0.7466637353867882,0.5782767994326912
+source_only,Spark Hard-Voting Ensemble,target_test,source_only_spark_hard_voting_ensemble_target_test.parquet,40369,2,2,False,False,False,0.5224025619989614,0.5447182073915996
+coral,Spark Logistic Regression,source_holdout,coral_spark_logistic_regression_source_holdout.parquet,13730,2,1,True,True,False,0.5,0.0
+coral,Spark Decision Tree,source_holdout,coral_spark_decision_tree_source_holdout.parquet,13730,2,1,True,True,False,0.5,0.0
+coral,Spark Random Forest,source_holdout,coral_spark_random_forest_source_holdout.parquet,13730,2,1,True,True,False,0.7145031018964257,0.0
+coral,Spark Gradient Boosted Tree,source_holdout,coral_spark_gradient_boosted_tree_source_holdout.parquet,13730,2,2,False,False,False,0.6723660732584558,0.00028563267637817766
+coral,Spark Hard-Voting Ensemble,source_holdout,coral_spark_hard_voting_ensemble_source_holdout.parquet,13730,2,1,True,True,False,0.695084034552608,0.0
+coral,Spark Logistic Regression,target_test,coral_spark_logistic_regression_target_test.parquet,40369,2,1,True,True,False,0.6068497906089145,0.0
+coral,Spark Decision Tree,target_test,coral_spark_decision_tree_target_test.parquet,40369,2,1,True,True,False,0.5,0.0
+coral,Spark Random Forest,target_test,coral_spark_random_forest_target_test.parquet,40369,2,1,True,True,False,0.47103722803376913,0.0
+coral,Spark Gradient Boosted Tree,target_test,coral_spark_gradient_boosted_tree_target_test.parquet,40369,2,2,False,True,False,0.7081076324693996,0.0
+coral,Spark Hard-Voting Ensemble,target_test,coral_spark_hard_voting_ensemble_target_test.parquet,40369,2,1,True,True,False,0.6013166869262587,0.0

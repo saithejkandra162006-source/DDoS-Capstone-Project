@@ -1,0 +1,29 @@
+{
+  "feature_order": [
+    "packet_rate",
+    "protocol"
+  ],
+  "fit_scope": "source training partition only",
+  "source_training_rows": 16011,
+  "imputer_strategy": "median",
+  "imputer_statistics": [
+    614.1720845779886,
+    6.0
+  ],
+  "scaler_type": "StandardScaler",
+  "scaler_mean": [
+    10776.908765364662,
+    9.531509587158828
+  ],
+  "scaler_scale": [
+    41857.365916685085,
+    9.328858283063628
+  ],
+  "scaler_variance": [
+    1752039081.4832704,
+    87.02759686548487
+  ],
+  "pipeline_path": "pair_matrix_oneclass_fix_retry_20261230\\models\\preprocessing_ciciot2023_ton_iot.joblib",
+  "selected_source_validation_preprocessing": "standard",
+  "source_validation_f1": 0.7593939393939394
+}

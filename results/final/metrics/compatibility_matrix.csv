@@ -1,0 +1,31 @@
+source,target,compatible,feature_count,common_features,reason,execution_status
+BoT-IoT,CIC-DDoS2019,True,10,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol,Full documented common-feature mapping is available.,completed
+BoT-IoT,CIC-IDS2017,True,9,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate,Partial semantic mapping with 9 features; interpret as a limited-feature experiment.,completed
+BoT-IoT,CSE-CIC-IDS2018,True,10,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol,Full documented common-feature mapping is available.,completed
+BoT-IoT,CICIoT2023,True,2,packet_rate|protocol,Partial semantic mapping with 2 features; interpret as a limited-feature experiment.,completed
+BoT-IoT,ToN-IoT,True,10,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol,Full documented common-feature mapping is available.,completed
+CIC-DDoS2019,BoT-IoT,True,10,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol,Full documented common-feature mapping is available.,completed
+CIC-DDoS2019,CIC-IDS2017,True,9,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate,Partial semantic mapping with 9 features; interpret as a limited-feature experiment.,completed
+CIC-DDoS2019,CSE-CIC-IDS2018,True,10,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol,Full documented common-feature mapping is available.,completed
+CIC-DDoS2019,CICIoT2023,True,2,packet_rate|protocol,Partial semantic mapping with 2 features; interpret as a limited-feature experiment.,completed
+CIC-DDoS2019,ToN-IoT,True,10,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol,Full documented common-feature mapping is available.,completed
+CIC-IDS2017,BoT-IoT,True,9,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate,Partial semantic mapping with 9 features; interpret as a limited-feature experiment.,completed
+CIC-IDS2017,CIC-DDoS2019,True,9,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate,Partial semantic mapping with 9 features; interpret as a limited-feature experiment.,completed
+CIC-IDS2017,CSE-CIC-IDS2018,True,9,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate,Partial semantic mapping with 9 features; interpret as a limited-feature experiment.,completed
+CIC-IDS2017,CICIoT2023,False,1,packet_rate,Only 1 verified common feature is available; at least 2 are required.,unsupported
+CIC-IDS2017,ToN-IoT,True,9,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate,Partial semantic mapping with 9 features; interpret as a limited-feature experiment.,completed
+CSE-CIC-IDS2018,BoT-IoT,True,10,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol,Full documented common-feature mapping is available.,completed
+CSE-CIC-IDS2018,CIC-DDoS2019,True,10,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol,Full documented common-feature mapping is available.,completed
+CSE-CIC-IDS2018,CIC-IDS2017,True,9,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate,Partial semantic mapping with 9 features; interpret as a limited-feature experiment.,completed
+CSE-CIC-IDS2018,CICIoT2023,True,2,packet_rate|protocol,Partial semantic mapping with 2 features; interpret as a limited-feature experiment.,completed
+CSE-CIC-IDS2018,ToN-IoT,True,10,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol,Full documented common-feature mapping is available.,completed
+CICIoT2023,BoT-IoT,True,2,packet_rate|protocol,Partial semantic mapping with 2 features; interpret as a limited-feature experiment.,completed
+CICIoT2023,CIC-DDoS2019,True,2,packet_rate|protocol,Partial semantic mapping with 2 features; interpret as a limited-feature experiment.,completed
+CICIoT2023,CIC-IDS2017,False,1,packet_rate,Only 1 verified common feature is available; at least 2 are required.,unsupported
+CICIoT2023,CSE-CIC-IDS2018,True,2,packet_rate|protocol,Partial semantic mapping with 2 features; interpret as a limited-feature experiment.,completed
+CICIoT2023,ToN-IoT,True,2,packet_rate|protocol,Partial semantic mapping with 2 features; interpret as a limited-feature experiment.,completed
+ToN-IoT,BoT-IoT,True,10,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol,Full documented common-feature mapping is available.,completed
+ToN-IoT,CIC-DDoS2019,True,10,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol,Full documented common-feature mapping is available.,completed
+ToN-IoT,CIC-IDS2017,True,9,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate,Partial semantic mapping with 9 features; interpret as a limited-feature experiment.,completed
+ToN-IoT,CSE-CIC-IDS2018,True,10,flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol,Full documented common-feature mapping is available.,completed
+ToN-IoT,CICIoT2023,True,2,packet_rate|protocol,Partial semantic mapping with 2 features; interpret as a limited-feature experiment.,completed

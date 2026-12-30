@@ -1,0 +1,16 @@
+pandas==3.1.2
+numpy==2.4.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+pyarrow==27.0.0
+pyspark==4.0.1
+jupyterlab
+notebook
+nbconvert
+nbformat
+joblib
+Pillow
+pytest
+jedi
+tabulate==0.10.0

@@ -1,0 +1,64 @@
+{
+  "feature_order": [
+    "flow_duration",
+    "forward_packets",
+    "backward_packets",
+    "total_packets",
+    "forward_bytes",
+    "backward_bytes",
+    "total_bytes",
+    "packet_rate",
+    "byte_rate"
+  ],
+  "fit_scope": "source training partition only",
+  "source_training_rows": 16045,
+  "imputer_strategy": "median",
+  "imputer_statistics": [
+    0.024864,
+    4.0,
+    0.0,
+    4.0,
+    184.0,
+    0.0,
+    572.0,
+    188.37714,
+    7693.0474
+  ],
+  "scaler_type": "StandardScaler",
+  "scaler_mean": [
+    9.6973137404799,
+    18.02742287316921,
+    4.619445310065441,
+    22.646868183234652,
+    6251.8992209411035,
+    3356.2616391399188,
+    9608.160860081021,
+    115885.3864870932,
+    42485895.670026936
+  ],
+  "scaler_scale": [
+    25.920264746746195,
+    39.15791708165317,
+    27.25237054659747,
+    54.332317226858876,
+    16396.656513944403,
+    61980.933365718294,
+    64117.94848143428,
+    398398.88763994194,
+    240462813.2872542
+  ],
+  "scaler_variance": [
+    671.8601245414136,
+    1533.3424701736246,
+    742.6917004090533,
+    2952.000695240026,
+    268850344.83627546,
+    3841636100.885611,
+    4111111317.4678607,
+    158721673672.74307,
+    5.782236457402089e+16
+  ],
+  "pipeline_path": "pair_matrix_oneclass_fix_retry_20261230\\models\\preprocessing_cic_ddos2019_cic_ids2017.joblib",
+  "selected_source_validation_preprocessing": "standard",
+  "source_validation_f1": 0.9955328653477984
+}

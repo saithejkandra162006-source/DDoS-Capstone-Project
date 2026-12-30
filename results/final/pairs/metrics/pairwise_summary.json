@@ -1,0 +1,780 @@
+{
+  "run_id": "20261230T183500Z",
+  "output_directory": "pair_matrix_oneclass_fix_retry_20261230",
+  "supported_directed_pairs": 28,
+  "unsupported_directed_pairs": 2,
+  "completed_directed_pairs": 28,
+  "failed_pairs": [],
+  "dataset_load_errors": {},
+  "pair_prediction_rows": 112,
+  "prediction_metric_recalculation_passed": true,
+  "sampling": {
+    "source_per_class_cap": 10000,
+    "target_unstratified_row_cap": 100000,
+    "seed": 42
+  },
+  "model": "RandomForestClassifier with balanced subsampling, source-validation preprocessing/CORAL/threshold tuning; no target-label tuning",
+  "fallback_coral_regularization_from_main_run": 0.01,
+  "pair_splits": {
+    "BoT-IoT->CIC-DDoS2019": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16051,
+      "source_holdout_rows": 3949,
+      "target_adaptation_rows": 79891,
+      "target_test_rows": 20109,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate",
+        "protocol"
+      ]
+    },
+    "BoT-IoT->CIC-IDS2017": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16042,
+      "source_holdout_rows": 3958,
+      "target_adaptation_rows": 80277,
+      "target_test_rows": 19723,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate"
+      ]
+    },
+    "BoT-IoT->CSE-CIC-IDS2018": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16051,
+      "source_holdout_rows": 3949,
+      "target_adaptation_rows": 80601,
+      "target_test_rows": 19399,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate",
+        "protocol"
+      ]
+    },
+    "BoT-IoT->CICIoT2023": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16151,
+      "source_holdout_rows": 3849,
+      "target_adaptation_rows": 80006,
+      "target_test_rows": 19994,
+      "features": [
+        "packet_rate",
+        "protocol"
+      ]
+    },
+    "BoT-IoT->ToN-IoT": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16051,
+      "source_holdout_rows": 3949,
+      "target_adaptation_rows": 82799,
+      "target_test_rows": 17201,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate",
+        "protocol"
+      ]
+    },
+    "CIC-DDoS2019->BoT-IoT": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 15971,
+      "source_holdout_rows": 4029,
+      "target_adaptation_rows": 80558,
+      "target_test_rows": 19442,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate",
+        "protocol"
+      ]
+    },
+    "CIC-DDoS2019->CIC-IDS2017": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16045,
+      "source_holdout_rows": 3955,
+      "target_adaptation_rows": 80277,
+      "target_test_rows": 19723,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate"
+      ]
+    },
+    "CIC-DDoS2019->CSE-CIC-IDS2018": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 15971,
+      "source_holdout_rows": 4029,
+      "target_adaptation_rows": 80601,
+      "target_test_rows": 19399,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate",
+        "protocol"
+      ]
+    },
+    "CIC-DDoS2019->CICIoT2023": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 15649,
+      "source_holdout_rows": 4351,
+      "target_adaptation_rows": 80006,
+      "target_test_rows": 19994,
+      "features": [
+        "packet_rate",
+        "protocol"
+      ]
+    },
+    "CIC-DDoS2019->ToN-IoT": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 15971,
+      "source_holdout_rows": 4029,
+      "target_adaptation_rows": 82799,
+      "target_test_rows": 17201,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate",
+        "protocol"
+      ]
+    },
+    "CIC-IDS2017->BoT-IoT": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16020,
+      "source_holdout_rows": 3980,
+      "target_adaptation_rows": 80595,
+      "target_test_rows": 19405,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate"
+      ]
+    },
+    "CIC-IDS2017->CIC-DDoS2019": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16020,
+      "source_holdout_rows": 3980,
+      "target_adaptation_rows": 79643,
+      "target_test_rows": 20357,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate"
+      ]
+    },
+    "CIC-IDS2017->CSE-CIC-IDS2018": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16020,
+      "source_holdout_rows": 3980,
+      "target_adaptation_rows": 80412,
+      "target_test_rows": 19588,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate"
+      ]
+    },
+    "CIC-IDS2017->ToN-IoT": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16020,
+      "source_holdout_rows": 3980,
+      "target_adaptation_rows": 85614,
+      "target_test_rows": 14386,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate"
+      ]
+    },
+    "CSE-CIC-IDS2018->BoT-IoT": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16082,
+      "source_holdout_rows": 3918,
+      "target_adaptation_rows": 80558,
+      "target_test_rows": 19442,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate",
+        "protocol"
+      ]
+    },
+    "CSE-CIC-IDS2018->CIC-DDoS2019": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16082,
+      "source_holdout_rows": 3918,
+      "target_adaptation_rows": 79891,
+      "target_test_rows": 20109,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate",
+        "protocol"
+      ]
+    },
+    "CSE-CIC-IDS2018->CIC-IDS2017": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16088,
+      "source_holdout_rows": 3912,
+      "target_adaptation_rows": 80277,
+      "target_test_rows": 19723,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate"
+      ]
+    },
+    "CSE-CIC-IDS2018->CICIoT2023": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 15964,
+      "source_holdout_rows": 4036,
+      "target_adaptation_rows": 80006,
+      "target_test_rows": 19994,
+      "features": [
+        "packet_rate",
+        "protocol"
+      ]
+    },
+    "CSE-CIC-IDS2018->ToN-IoT": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16082,
+      "source_holdout_rows": 3918,
+      "target_adaptation_rows": 82799,
+      "target_test_rows": 17201,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate",
+        "protocol"
+      ]
+    },
+    "CICIoT2023->BoT-IoT": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16011,
+      "source_holdout_rows": 3989,
+      "target_adaptation_rows": 78225,
+      "target_test_rows": 21775,
+      "features": [
+        "packet_rate",
+        "protocol"
+      ]
+    },
+    "CICIoT2023->CIC-DDoS2019": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16011,
+      "source_holdout_rows": 3989,
+      "target_adaptation_rows": 80681,
+      "target_test_rows": 19319,
+      "features": [
+        "packet_rate",
+        "protocol"
+      ]
+    },
+    "CICIoT2023->CSE-CIC-IDS2018": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16011,
+      "source_holdout_rows": 3989,
+      "target_adaptation_rows": 79977,
+      "target_test_rows": 20023,
+      "features": [
+        "packet_rate",
+        "protocol"
+      ]
+    },
+    "CICIoT2023->ToN-IoT": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16011,
+      "source_holdout_rows": 3989,
+      "target_adaptation_rows": 83333,
+      "target_test_rows": 16667,
+      "features": [
+        "packet_rate",
+        "protocol"
+      ]
+    },
+    "ToN-IoT->BoT-IoT": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 14627,
+      "source_holdout_rows": 5373,
+      "target_adaptation_rows": 80558,
+      "target_test_rows": 19442,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate",
+        "protocol"
+      ]
+    },
+    "ToN-IoT->CIC-DDoS2019": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 14627,
+      "source_holdout_rows": 5373,
+      "target_adaptation_rows": 79891,
+      "target_test_rows": 20109,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate",
+        "protocol"
+      ]
+    },
+    "ToN-IoT->CIC-IDS2017": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16668,
+      "source_holdout_rows": 3332,
+      "target_adaptation_rows": 80277,
+      "target_test_rows": 19723,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate"
+      ]
+    },
+    "ToN-IoT->CSE-CIC-IDS2018": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 14627,
+      "source_holdout_rows": 5373,
+      "target_adaptation_rows": 80601,
+      "target_test_rows": 19399,
+      "features": [
+        "flow_duration",
+        "forward_packets",
+        "backward_packets",
+        "total_packets",
+        "forward_bytes",
+        "backward_bytes",
+        "total_bytes",
+        "packet_rate",
+        "byte_rate",
+        "protocol"
+      ]
+    },
+    "ToN-IoT->CICIoT2023": {
+      "source_rows": 20000,
+      "target_rows": 100000,
+      "source_train_rows": 16894,
+      "source_holdout_rows": 3106,
+      "target_adaptation_rows": 80006,
+      "target_test_rows": 19994,
+      "features": [
+        "packet_rate",
+        "protocol"
+      ]
+    }
+  },
+  "compatibility": [
+    {
+      "source": "BoT-IoT",
+      "target": "CIC-DDoS2019",
+      "compatible": true,
+      "feature_count": 10,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol",
+      "reason": "Full documented common-feature mapping is available.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "BoT-IoT",
+      "target": "CIC-IDS2017",
+      "compatible": true,
+      "feature_count": 9,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate",
+      "reason": "Partial semantic mapping with 9 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "BoT-IoT",
+      "target": "CSE-CIC-IDS2018",
+      "compatible": true,
+      "feature_count": 10,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol",
+      "reason": "Full documented common-feature mapping is available.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "BoT-IoT",
+      "target": "CICIoT2023",
+      "compatible": true,
+      "feature_count": 2,
+      "common_features": "packet_rate|protocol",
+      "reason": "Partial semantic mapping with 2 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "BoT-IoT",
+      "target": "ToN-IoT",
+      "compatible": true,
+      "feature_count": 10,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol",
+      "reason": "Full documented common-feature mapping is available.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CIC-DDoS2019",
+      "target": "BoT-IoT",
+      "compatible": true,
+      "feature_count": 10,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol",
+      "reason": "Full documented common-feature mapping is available.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CIC-DDoS2019",
+      "target": "CIC-IDS2017",
+      "compatible": true,
+      "feature_count": 9,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate",
+      "reason": "Partial semantic mapping with 9 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CIC-DDoS2019",
+      "target": "CSE-CIC-IDS2018",
+      "compatible": true,
+      "feature_count": 10,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol",
+      "reason": "Full documented common-feature mapping is available.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CIC-DDoS2019",
+      "target": "CICIoT2023",
+      "compatible": true,
+      "feature_count": 2,
+      "common_features": "packet_rate|protocol",
+      "reason": "Partial semantic mapping with 2 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CIC-DDoS2019",
+      "target": "ToN-IoT",
+      "compatible": true,
+      "feature_count": 10,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol",
+      "reason": "Full documented common-feature mapping is available.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CIC-IDS2017",
+      "target": "BoT-IoT",
+      "compatible": true,
+      "feature_count": 9,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate",
+      "reason": "Partial semantic mapping with 9 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CIC-IDS2017",
+      "target": "CIC-DDoS2019",
+      "compatible": true,
+      "feature_count": 9,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate",
+      "reason": "Partial semantic mapping with 9 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CIC-IDS2017",
+      "target": "CSE-CIC-IDS2018",
+      "compatible": true,
+      "feature_count": 9,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate",
+      "reason": "Partial semantic mapping with 9 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CIC-IDS2017",
+      "target": "CICIoT2023",
+      "compatible": false,
+      "feature_count": 1,
+      "common_features": "packet_rate",
+      "reason": "Only 1 verified common feature is available; at least 2 are required.",
+      "execution_status": "unsupported"
+    },
+    {
+      "source": "CIC-IDS2017",
+      "target": "ToN-IoT",
+      "compatible": true,
+      "feature_count": 9,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate",
+      "reason": "Partial semantic mapping with 9 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CSE-CIC-IDS2018",
+      "target": "BoT-IoT",
+      "compatible": true,
+      "feature_count": 10,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol",
+      "reason": "Full documented common-feature mapping is available.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CSE-CIC-IDS2018",
+      "target": "CIC-DDoS2019",
+      "compatible": true,
+      "feature_count": 10,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol",
+      "reason": "Full documented common-feature mapping is available.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CSE-CIC-IDS2018",
+      "target": "CIC-IDS2017",
+      "compatible": true,
+      "feature_count": 9,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate",
+      "reason": "Partial semantic mapping with 9 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CSE-CIC-IDS2018",
+      "target": "CICIoT2023",
+      "compatible": true,
+      "feature_count": 2,
+      "common_features": "packet_rate|protocol",
+      "reason": "Partial semantic mapping with 2 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CSE-CIC-IDS2018",
+      "target": "ToN-IoT",
+      "compatible": true,
+      "feature_count": 10,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol",
+      "reason": "Full documented common-feature mapping is available.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CICIoT2023",
+      "target": "BoT-IoT",
+      "compatible": true,
+      "feature_count": 2,
+      "common_features": "packet_rate|protocol",
+      "reason": "Partial semantic mapping with 2 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CICIoT2023",
+      "target": "CIC-DDoS2019",
+      "compatible": true,
+      "feature_count": 2,
+      "common_features": "packet_rate|protocol",
+      "reason": "Partial semantic mapping with 2 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CICIoT2023",
+      "target": "CIC-IDS2017",
+      "compatible": false,
+      "feature_count": 1,
+      "common_features": "packet_rate",
+      "reason": "Only 1 verified common feature is available; at least 2 are required.",
+      "execution_status": "unsupported"
+    },
+    {
+      "source": "CICIoT2023",
+      "target": "CSE-CIC-IDS2018",
+      "compatible": true,
+      "feature_count": 2,
+      "common_features": "packet_rate|protocol",
+      "reason": "Partial semantic mapping with 2 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "CICIoT2023",
+      "target": "ToN-IoT",
+      "compatible": true,
+      "feature_count": 2,
+      "common_features": "packet_rate|protocol",
+      "reason": "Partial semantic mapping with 2 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "ToN-IoT",
+      "target": "BoT-IoT",
+      "compatible": true,
+      "feature_count": 10,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol",
+      "reason": "Full documented common-feature mapping is available.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "ToN-IoT",
+      "target": "CIC-DDoS2019",
+      "compatible": true,
+      "feature_count": 10,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol",
+      "reason": "Full documented common-feature mapping is available.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "ToN-IoT",
+      "target": "CIC-IDS2017",
+      "compatible": true,
+      "feature_count": 9,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate",
+      "reason": "Partial semantic mapping with 9 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "ToN-IoT",
+      "target": "CSE-CIC-IDS2018",
+      "compatible": true,
+      "feature_count": 10,
+      "common_features": "flow_duration|forward_packets|backward_packets|total_packets|forward_bytes|backward_bytes|total_bytes|packet_rate|byte_rate|protocol",
+      "reason": "Full documented common-feature mapping is available.",
+      "execution_status": "completed"
+    },
+    {
+      "source": "ToN-IoT",
+      "target": "CICIoT2023",
+      "compatible": true,
+      "feature_count": 2,
+      "common_features": "packet_rate|protocol",
+      "reason": "Partial semantic mapping with 2 features; interpret as a limited-feature experiment.",
+      "execution_status": "completed"
+    }
+  ]
+}

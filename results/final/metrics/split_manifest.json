@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "source": "BoT-IoT",
+  "target": "CIC-DDoS2019",
+  "source_phase2_train_rows": 57870,
+  "source_phase2_holdout_rows": 13730,
+  "source_inner_train_rows": 46097,
+  "source_inner_validation_rows": 11773,
+  "target_adaptation_rows": 155293,
+  "target_test_rows": 40369,
+  "source_train_holdout_overlap_groups": 0,
+  "source_inner_train_validation_overlap_groups": 0,
+  "target_adaptation_test_overlap_groups": 0,
+  "features": [
+    "flow_duration",
+    "forward_packets",
+    "backward_packets",
+    "total_packets",
+    "forward_bytes",
+    "backward_bytes",
+    "total_bytes",
+    "packet_rate",
+    "byte_rate",
+    "protocol"
+  ],
+  "target_labels_loaded_after_final_training": true,
+  "coral_target_test_features_used": false,
+  "coral_target_labels_used": false
+}

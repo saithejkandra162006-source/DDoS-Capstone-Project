@@ -1,0 +1,48 @@
+{
+  "regularization": 1e-06,
+  "regularization_method": "relative_ridge: lambda * mean_covariance_variance",
+  "source_ridge": 0.00019106150119752984,
+  "target_ridge": 4.921514913973734e-06,
+  "source_mean": [
+    4.895175201493776,
+    -0.4157918891128681
+  ],
+  "target_mean": [
+    0.9757252952108404,
+    -0.5466714996375273
+  ],
+  "source_covariance": [
+    [
+      381.8721049526622,
+      -1.2279272723563004
+    ],
+    [
+      -1.2279272723563004,
+      0.25089744239751355
+    ]
+  ],
+  "target_covariance": [
+    [
+      8.79438290318783,
+      -0.21534404876360536
+    ],
+    [
+      -0.21534404876360536,
+      1.0486469247596393
+    ]
+  ],
+  "alignment_matrix": [
+    [
+      0.15144884889183943,
+      0.003685762936313768
+    ],
+    [
+      -0.08992541227212195,
+      2.0566733195588367
+    ]
+  ],
+  "source_rows": 15649,
+  "target_adaptation_rows": 80006,
+  "target_test_data_used": false,
+  "target_labels_used": false
+}
